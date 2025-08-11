@@ -1,0 +1,50 @@
+class Livro:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}")
+
+
+
+class Revista:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}")
+
+
+
+class Jornal:
+    def __init__(self, titulo, autores, editora):
+        self.titulo = titulo
+        self.autores = autores
+        self.editora = editora
+
+    def display_details(self):
+        print(f"Título: {self.titulo}")
+        print(f"Autor(es): {self.autores}")
+        print(f"Editora: {self.editora}")
+
+
+
+# Criando instâncias
+livro = Livro("Dom Casmurro", "Machado de Assis", "Editora XYZ")
+revista = Revista("Ciência Hoje", "Equipe CH", "Sociedade Brasileira de Ciência")
+jornal = Jornal("Folha de São Paulo", "Redação FSP", "Grupo Folha")
+
+# Exibindo os detalhes
+livro.display_details()
+print("\n")
+revista.display_details()
+print("\n")
+jornal.display_details()
